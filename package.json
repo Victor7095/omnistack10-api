@@ -14,7 +14,7 @@
     "axios": "^1.22.0",
     "cors": "^2.8.5",
     "express": "^5.2.1",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.5",
     "socket.io": "^4.8.0"
   },
   "devDependencies": {
